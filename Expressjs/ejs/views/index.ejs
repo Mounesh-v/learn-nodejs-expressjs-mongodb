@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <-this>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EJS</title>
+    <!-- <style>
+      body {
+        background: #000;
+        color: white;
+      }
+    </style> -->
+    <link rel="stylesheet" href="style.css"> 
+  </head>
+  <body>
+    <h1>Learning EJS <%= name %></h1>
+    <ul>
+      <li style="font-size: 32px">
+        <%= products[0].title %> - ₹ <%=products[0].price%>
+      </li>
+      <li style="font-size: 32px">
+        <%= products[1].title %> - ₹ <%=products[1].price%>
+      </li>
+      <li style="font-size: 32px">
+        <%= products[2].title %> - ₹ <%=products[2].price%>
+      </li>
+    </ul>
+  </body>
+</html>

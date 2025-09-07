@@ -1,0 +1,10 @@
+i am learning mern in youtube 
+This is a sample text file.
+It contains a few lines of text to demonstrate editing in VS Code.
+
+Line 1: Hello, World!
+Line 2: VS Code is a powerful editor.
+Line 3: You can change terminal text color using settings.json.
+Line 4: This file is named sample.txt.
+
+End of file.

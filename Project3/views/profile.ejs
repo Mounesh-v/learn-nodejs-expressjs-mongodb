@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        background-image: linear-gradient(265deg, #000000, #434343);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="bg-black text-light">
+    <style>
+      :root {
+        --bg1: #0f0c29;
+        --bg2: #302b63;
+        --bg3: #24243e;
+        --accent: #7c5cff;
+        --accent2: #22d3ee;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+      }
+      body {
+        background: radial-gradient(
+            60% 100% at 10% 0%,
+            #1a1036 0%,
+            transparent 70%
+          ),
+          radial-gradient(70% 120% at 100% 0%, #062a36 0%, transparent 60%),
+          linear-gradient(135deg, var(--bg1), var(--bg2) 50%, var(--bg3));
+        min-height: 100vh;
+        margin: 0;
+        color: var(--text);
+        overflow-x: hidden;
+      }
+      body::before,
+      body::after {
+        content: "";
+        position: fixed;
+        inset: auto;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        filter: blur(80px);
+        opacity: 0.35;
+        z-index: 0;
+        pointer-events: none;
+      }
+      body::before {
+        background: conic-gradient(from 120deg, var(--accent), transparent 60%);
+        right: -120px;
+        top: -120px;
+      }
+      body::after {
+        background: radial-gradient(
+          circle at 30% 30%,
+          var(--accent2),
+          transparent 60%
+        );
+        left: -140px;
+        bottom: -140px;
+      }
+      .container {
+        width: min(92vw, 560px);
+        border-radius: 18px;
+        backdrop-filter: blur(14px) saturate(120%);
+        background: linear-gradient(180deg, #0a0a0acc, #0a0a0a9d) padding-box,
+          linear-gradient(120deg, #3b82f6, #a78bfa, #22d3ee) border-box;
+        border: 2px solid transparent;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45),
+          inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        position: relative;
+        z-index: 1;
+        text-align: center;
+      }
+      h1 {
+        letter-spacing: 0.5px;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 6px;
+        background: linear-gradient(
+          90deg,
+          #fff,
+          #d1d5db 35%,
+          #a78bfa 70%,
+          #22d3ee
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      h4 {
+        color: #cbd5e1;
+        font-weight: 600;
+        margin-top: 0;
+      }
+      .avatar {
+        width: 160px;
+        height: 160px;
+        border-radius: 999px;
+        border: 2px solid #a3e635;
+        object-fit: cover;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45), 0 0 0 6px #7c5cff22;
+        transition: transform 0.2s ease;
+      }
+      .avatar:hover {
+        transform: translateY(-2px) scale(1.01);
+      }
+      .container .my-5 {
+        margin-top: 24px !important;
+        margin-bottom: 8px !important;
+      }
+      .btn-danger {
+        background: linear-gradient(135deg, #ef4444, #f97316);
+        border: none;
+        height: 44px;
+        border-radius: 12px;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        color: #fff;
+        box-shadow: 0 12px 24px rgba(239, 68, 68, 0.35), 0 2px 8px rgba(0, 0, 0, 0.35);
+        transition: transform 0.08s ease, filter 0.2s ease, box-shadow 0.2s ease;
+      }
+      .btn-danger:hover {
+        filter: brightness(1.05);
+        box-shadow: 0 14px 28px rgba(239, 68, 68, 0.42), 0 4px 12px rgba(0, 0, 0, 0.45);
+        text-decoration: none;
+      }
+      .btn-danger:active {
+        transform: translateY(1px) scale(0.99);
+      }
+    </style>
+    <div
+      class="container my-10 p-3"
+      style="width: 600px; border-radius: 10px; border: 2px solid blue"
+    >
+      <h1 class="text-center">Welcome <%= user.name %></h1>
+      <h4><%= user.email%></h4>
+      <div class="my-5">
+        <img src="<%= user.imgUrl %>" alt="" class="avatar" />
+      </div>
+
+      <div class="my-5">
+        <a href="/" class="btn btn-danger mx-3">Logout</a>
+      </div>
+    </div>
+  </body>
+</html>

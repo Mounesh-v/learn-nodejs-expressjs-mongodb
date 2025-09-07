@@ -1,0 +1,4 @@
+user_name=mouneshv696
+password=hIrzIi4ac7fPEnKv
+
+compass_uri = mongodb+srv://mouneshv696:hIrzIi4ac7fPEnKv@cluster0.cdcuqxk.mongodb.net/
